@@ -1,6 +1,5 @@
 <?php
-// Portuguese (thanks crouch)
-// This is mostly inspired by how Roblox does it; I may have missed some mistakes, so please verify it for me.
+// Portuguese (thanks crouch and aze)
 $lang = array(
     // each text uses the english sentence as its key, so anything missing here is gonna be in english.
     "Games" => "Jogos",
